@@ -7,7 +7,7 @@ From a Terminal prompt:
        ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 
 
-
+`
 
 ==> This script will install:
 /usr/local/bin/brew
@@ -181,7 +181,7 @@ Read the analytics documentation (and how to opt-out) here:
 - Run `brew help` to get started
 - Further documentation: 
     https://docs.brew.sh
-
+`
 
 Install "Cmake"
 The command brew install cmake
