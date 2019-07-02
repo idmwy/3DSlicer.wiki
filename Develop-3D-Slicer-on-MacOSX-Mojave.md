@@ -4,7 +4,8 @@ Welcome to the 3DSlicer wiki!
 
 **Mac OSX 10.14 (Mojave)**
 
-Install Qt 5.11.2 using[Qt Online Installer for macOS](http://download.qt.io/official_releases/online_installers/qt-unified-mac-x64-online.dmg)
+Install Qt 5.11.2 using [Qt Online Installer for macOS](http://download.qt.io/official_releases/online_installers/qt-unified-mac-x64-online.dmg)
+
 XCode command line tools must be installed:
 
        xcode-select --install
