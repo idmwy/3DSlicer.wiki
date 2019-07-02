@@ -1,5 +1,10 @@
 Welcome to the 3DSlicer wiki!
 
+## MacOSX 
+XCode command line tools must be installed:
+
+       xcode-select --install
+
 ### Install brew
 
 From a Terminal prompt:
