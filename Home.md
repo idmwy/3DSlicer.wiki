@@ -6,7 +6,7 @@ From a Terminal prompt:
 
        ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 
-
+Then you will see:
 
        ==> This script will install:
        /usr/local/bin/brew
@@ -19,13 +19,13 @@ From a Terminal prompt:
        Press RETURN to continue or any other key to abort
        ==> Downloading and installing Homebrew...
        remote: Enumerating objects: 11, done.
-remote: Counting objects: 100% (11/11), done.
-remote: Compressing objects: 100% (11/11), done.
-remote: Total 124515 (delta 1), reused 4 (delta 0), pack-reused 124504
-Receiving objects: 100% (124515/124515), 29.46 MiB | 3.14 MiB/s, done.
-Resolving deltas: 100% (91231/91231), done.
-From https://github.com/Homebrew/brew
- * [new branch]      master     -> origin/master
+       remote: Counting objects: 100% (11/11), done.
+       remote: Compressing objects: 100% (11/11), done.
+       remote: Total 124515 (delta 1), reused 4 (delta 0), pack-reused 124504
+       Receiving objects: 100% (124515/124515), 29.46 MiB | 3.14 MiB/s, done.
+       Resolving deltas: 100% (91231/91231), done.
+       From https://github.com/Homebrew/brew
+       * [new branch]      master     -> origin/master
  * [new tag]         0.1        -> 0.1
  * [new tag]         0.2        -> 0.2
  * [new tag]         0.3        -> 0.3
