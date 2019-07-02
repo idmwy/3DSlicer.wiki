@@ -182,5 +182,7 @@ Then you will see:
        https://docs.brew.sh
 
 
-Install "Cmake"
-The command brew install cmake
+### Install "Cmake"
+The command 
+
+       brew install cmake
