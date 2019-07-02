@@ -7,19 +7,18 @@ From a Terminal prompt:
        ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 
 
-`
 
-==> This script will install:
-/usr/local/bin/brew
-/usr/local/share/doc/homebrew
-/usr/local/share/man/man1/brew.1
-/usr/local/share/zsh/site-functions/_brew
-/usr/local/etc/bash_completion.d/brew
-/usr/local/Homebrew
+       ==> This script will install:
+       /usr/local/bin/brew
+       /usr/local/share/doc/homebrew
+       /usr/local/share/man/man1/brew.1
+       /usr/local/share/zsh/site-functions/_brew
+       /usr/local/etc/bash_completion.d/brew
+       /usr/local/Homebrew
 
-Press RETURN to continue or any other key to abort
-==> Downloading and installing Homebrew...
-remote: Enumerating objects: 11, done.
+       Press RETURN to continue or any other key to abort
+       ==> Downloading and installing Homebrew...
+       remote: Enumerating objects: 11, done.
 remote: Counting objects: 100% (11/11), done.
 remote: Compressing objects: 100% (11/11), done.
 remote: Total 124515 (delta 1), reused 4 (delta 0), pack-reused 124504
