@@ -18,6 +18,7 @@ if the following errors appears:
 Then you need to install manually:
 * install XCode from AppStore
 *  manually install Command Tools
+
 XCode --> Open Developer Tool --> More Developer tools --> (Login with Apple., the annoying part) and download the Command Line Tools (macOS 10.14) for Xcode 10.2.1
 
 
