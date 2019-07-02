@@ -186,3 +186,18 @@ Then you will see:
 The command 
 
        brew install cmake
+
+The following will shown:
+
+       ==> Downloading https://homebrew.bintray.com/bottles/cmake-3.14.5.mojave.bottle.
+       ==> Downloading from https://akamai.bintray.com/5c/5c421f98d773951dc9cdb0888e012
+       ######################################################################## 100.0%
+       ==> Pouring cmake-3.14.5.mojave.bottle.tar.gz
+       ==> Caveats
+       Emacs Lisp files have been installed to:
+       /usr/local/share/emacs/site-lisp/cmake
+       ==> Summary
+      🍺  /usr/local/Cellar/cmake/3.14.5: 5,674 files, 50.4MB
+      ==> `brew cleanup` has not been run in 30 days, running now...
+
+
