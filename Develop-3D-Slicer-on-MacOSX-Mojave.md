@@ -10,6 +10,22 @@ XCode command line tools must be installed:
 
        xcode-select --install
 
+if the following errors appears:
+
+        xcode-select: error: invalid developer directory '/Library/Developer/CommandLineTools'
+        Failed during: /usr/bin/sudo /usr/bin/xcode-select --switch /Library/Developer/CommandLineTools 
+
+Then you need to install manually:
+* install XCode from AppStore
+*  manually install Command Tools
+
+
+
+
+
+
+
+
 ### Install brew
 
 From a Terminal prompt:
